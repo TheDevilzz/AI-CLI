@@ -1,0 +1,27 @@
+{
+  "name": "qwen-cli",
+  "version": "1.0.1",
+  "description": "NonBas AI CLI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bin": {
+    "nonbas": "./index.js"
+  },
+  "dependencies": {
+    "@huggingface/inference": "latest",
+    "boxen": "latest",
+    "chalk": "latest",
+    "cli-table3": "^0.6.5",
+    "diff": "latest",
+    "dotenv": "latest",
+    "figlet": "latest",
+    "gradient-string": "latest",
+    "ora": "latest"
+  }
+}
